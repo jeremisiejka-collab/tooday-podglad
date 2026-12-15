@@ -1,1 +1,1 @@
-import{t as e}from"./gsap.DRoLVGD_.js";import{n as t,r as n}from"./motion.rqY86C4y.js";t||n.batch(`.list li`,{start:`top 94%`,once:!0,onEnter:t=>e.from(t,{opacity:0,y:18,duration:.6,ease:`power3.out`,stagger:.04})});
+import{t as e}from"./gsap.DRoLVGD_.js";import{n as t,r as n}from"./motion.m0b1l3s2.js";t||n.batch(`.list li`,{start:`top 94%`,once:!0,onEnter:t=>e.from(t,{opacity:0,y:18,duration:.6,ease:`power3.out`,stagger:.04})});

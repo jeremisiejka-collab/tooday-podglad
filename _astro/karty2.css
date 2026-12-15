@@ -98,3 +98,22 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .pc-stats{flex-wrap:nowrap}.pc-stats div{flex:0 1 auto}.pc-stats dt{overflow:hidden;text-overflow:ellipsis}
 .sh-stats dd{white-space:nowrap}
 @media (max-width:820px){.sh-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.sh-stats div{padding:11px 11px 12px}.sh-stats dd{font-size:clamp(22px,7vw,30px)}.sh-stats dt{font-size:11px}}
+/* v3: równe kafelki i płynność — bez przesunięć z animacji wejścia, bez rozmyć, mniej warstw */
+.pcard{transform:none!important;isolation:auto;transition:translate .45s var(--ease),box-shadow .45s var(--ease),opacity .4s;contain:layout paint}
+.pc-kind,.sh-count{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0b0b0dcc!important}
+@media (hover:hover) and (pointer:fine){.pcard:hover{transform:none!important;translate:0 -6px}}
+@media (width<=820px){
+ .grid[data-astro-cid-v2hinhug]{gap:12px!important}
+ .pcard{aspect-ratio:3/4.3;border-radius:18px}
+ .pcard .pc{padding:0 12px 12px!important}
+ .pcard .pc-name,.person[data-astro-cid-v2hinhug] h2.pc-name{font-size:clamp(20px,6.2vw,28px)!important;line-height:.92!important;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .pc-sub{font-size:12px!important;margin-top:4px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+ .pc-stats{margin-top:8px!important;gap:12px!important}
+ .pc-stats dd{font-size:15px!important}.pc-stats dt{font-size:10.5px!important}
+ .pcard:after{background:linear-gradient(180deg,#0000 48%,#0644f6b8 70%,var(--blue) 100%)!important}
+ .pc-kind{top:9px!important;left:9px!important;font-size:9.5px!important;padding:5px 8px!important}
+ .pc-plus{top:8px!important;right:8px!important;width:28px!important;height:28px!important;font-size:15px!important}
+}
+.pcard{transition:none!important}
+@media (hover:hover) and (pointer:fine){.pcard{transition:translate .45s var(--ease),box-shadow .45s var(--ease)!important}}
+.pc-stats div{min-width:0}.pc-stats dd{white-space:nowrap}.pc-stats dt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

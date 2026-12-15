@@ -23,3 +23,5 @@
 html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .hero-in[data-astro-cid-lcdefpme]{grid-template-columns:minmax(0,1fr)!important}
 @media (aspect-ratio<=5/4){.hero-lead[data-astro-cid-lcdefpme]{width:0!important;min-width:min(calc(100vw - 2 * var(--pad)),30ch)!important;max-width:none!important}}
+/* Płynność na telefonie: bez rozmycia pod nagłówkiem (drogie przy przewijaniu na iOS) */
+@media (hover:none){.hdr[data-astro-cid-nen7h5rs].is-scrolled[data-theme=ink]{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0b0b0df5!important}.hdr[data-astro-cid-nen7h5rs].is-scrolled[data-theme=blue]{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0644f6f7!important}}

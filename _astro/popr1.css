@@ -1,9 +1,8 @@
-/* Poprawki: bez linii podziału, jedna rodzina nagłówków (bez szerokiego kroju Anybody) */
-:root,body,.band,.foot,.menu,main,header,footer,section{--rule:#0000!important;--hair:#0000!important;--f-display:"Sofia Sans Extra Condensed Variable","Arial Narrow",sans-serif!important}
+/* Poprawki: bez linii podziału,  */
+:root,body,.band,.foot,.menu,main,header,footer,section{--rule:#0000!important;--hair:#0000!important}
 .sheet{--hair:#ffffff2e!important}
 .sh-facts,.sh-facts div{border:0!important}
 .menu p{border-top:0!important}
-.display{font-variation-settings:normal!important;text-transform:uppercase!important;letter-spacing:-.01em!important;font-weight:800!important;line-height:.86!important}
 /* Odstępy: mniej pustych dziur między blokami, przycisk obok tekstu */
 .band{padding-bottom:calc(clamp(48px,5.5vw,88px) + var(--r))!important}
 .foot[data-astro-cid-lcdefpme]{justify-content:flex-start!important;align-items:center!important;gap:clamp(22px,3vw,48px)!important;margin-top:clamp(28px,3.4vw,56px)!important}
@@ -11,17 +10,13 @@
 .brands[data-astro-cid-lcdefpme]{margin-top:clamp(44px,5vw,80px)!important;padding-top:0!important}
 .label[data-astro-cid-lcdefpme]{padding-bottom:0!important}
 @media (width<=820px){.foot[data-astro-cid-lcdefpme]{align-items:flex-start!important;gap:18px!important}}
-.ct-head[data-astro-cid-he3spzz3]{font-size:clamp(64px,13.5vw,232px)!important;max-width:6.4em!important}
-.ct-dot[data-astro-cid-he3spzz3],.hero-dot[data-astro-cid-lcdefpme]{font-size:clamp(17px,1.6vw,24px)!important;letter-spacing:.01em!important}
-@media (width<=820px){.ct-head[data-astro-cid-he3spzz3]{font-size:19vw!important}}
 .steps[data-astro-cid-3yyjcl6m]{border-top:0!important}
 /* Hero: treść od góry, bez pustej dziury pod nagłówkiem */
 @media (aspect-ratio<=5/4){.hero[data-astro-cid-lcdefpme]{min-height:0!important}.hero-in[data-astro-cid-lcdefpme]{grid-template-rows:auto auto!important;padding-top:calc(var(--header-h) + 4px)!important}.hero-lock[data-astro-cid-lcdefpme]{align-self:start!important;margin-top:12px!important;padding-bottom:0!important}.hero-meta[data-astro-cid-lcdefpme]{margin-top:clamp(26px,6vw,40px)}}
-/* Menu: grube, wersaliki */
-.menu[data-astro-cid-nen7h5rs] nav[data-astro-cid-nen7h5rs] a[data-astro-cid-nen7h5rs]{font-family:"Sofia Sans Extra Condensed Variable","Arial Narrow",sans-serif!important;font-variation-settings:normal!important;font-weight:900!important;text-transform:uppercase!important;letter-spacing:-.005em!important;line-height:.92!important;font-size:clamp(52px,16vw,96px)!important;padding:2px 0!important}
 /* Bez przesuwania na boki i bez powiększania */
 html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .hero-in[data-astro-cid-lcdefpme]{grid-template-columns:minmax(0,1fr)!important}
 @media (aspect-ratio<=5/4){.hero-lead[data-astro-cid-lcdefpme]{width:0!important;min-width:min(calc(100vw - 2 * var(--pad)),30ch)!important;max-width:none!important}}
 /* Płynność na telefonie: bez rozmycia pod nagłówkiem (drogie przy przewijaniu na iOS) */
 @media (hover:none){.hdr[data-astro-cid-nen7h5rs].is-scrolled[data-theme=ink]{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0b0b0df5!important}.hdr[data-astro-cid-nen7h5rs].is-scrolled[data-theme=blue]{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0644f6f7!important}}
+.hero-dot[data-astro-cid-lcdefpme]{line-height:1.05!important}

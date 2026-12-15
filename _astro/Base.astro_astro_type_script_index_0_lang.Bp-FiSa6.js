@@ -1,1 +1,1 @@
-import{t as e}from"./motion.m0b1l3s2.js";e();
+import{t as e}from"./motion.karty1.js";e();

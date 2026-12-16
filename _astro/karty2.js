@@ -10,6 +10,7 @@ const fill=slug=>{const p=D[slug];
  $('.sh-kind').textContent=p.kind;$('.sh-name').textContent=p.name;$('.sh-tema').textContent=p.tematyka||'';
  $('.sh-stats').innerHTML=p.stats.map(([v,l])=>`<div><dd>${esc(v)}</dd><dt>${esc(l)}</dt></div>`).join('');
  $('.sh-desc').textContent=p.opis||'';
+ $('.sh-cta').href='mailto:kontakt@tooday.pl?subject='+encodeURIComponent('Zaproszenie do kampanii: '+p.name)+'&body='+encodeURIComponent('Cześć,\n\nchcemy porozmawiać o kampanii z udziałem: '+p.name+'.\n\nMarka:\nTermin:\nBudżet:\nKilka słów o pomyśle:\n');
  $('.sh-hl').innerHTML=(p.wyroznienia||[]).map(x=>`<li>${esc(x)}</li>`).join('');
  const f=[['Prawdziwe imię',p.cat],['Platformy',(p.platformy||[]).join(', ')],['Działa od',p.od]].filter(x=>x[1]);
  $('.sh-facts').innerHTML=f.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');$('.sh-facts').hidden=!f.length;

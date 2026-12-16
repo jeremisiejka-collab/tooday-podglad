@@ -60,3 +60,5 @@ html{scroll-padding-top:0!important}
 .menu nav a{font-family:Anybody Black,Anybody Variable,Arial Black,sans-serif!important;font-stretch:normal!important;font-weight:900!important}
 
 a.tw-item{cursor:pointer!important;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}a.tw-item:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+
+.hero-bar .hero-slide:not(.on):not(.out){visibility:hidden}

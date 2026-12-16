@@ -4,7 +4,7 @@ const nav=(performance.getEntriesByType&&performance.getEntriesByType('navigatio
 // Odświeżenie: zawsze góra strony, bez kotwicy w adresie.
 if(nav.type==='reload'&&location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
 const isCard=h=>{const d=document.getElementById('karty-data');try{return !!(d&&JSON.parse(d.textContent)[h])}catch(e){return false}};
-const sec=h=>{if(!h||isCard(h))return null;const el=document.getElementById(h);return el&&el.matches('section,.band,[data-header]')?el:null};
+const sec=h=>{if(!h||isCard(h))return null;const el=document.getElementById(h);return el&&el.matches('section,.band,[data-header],footer')?el:null};
 const rad=el=>parseFloat(getComputedStyle(el).borderTopLeftRadius)||0;
 const yOf=el=>el.getBoundingClientRect().top+scrollY+rad(el);
 const goTo=(el,smooth)=>{const y=yOf(el),L=window.__lenis;if(smooth&&L){L.scrollTo(y,{duration:1.1,force:true})}else{if(L)L.scrollTo(y,{immediate:true,force:true});window.scrollTo(0,y)}};

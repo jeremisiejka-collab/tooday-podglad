@@ -20,3 +20,4 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y;-webkit-text-s
 /* Płynność na telefonie: bez rozmycia pod nagłówkiem (drogie przy przewijaniu na iOS) */
 @media (hover:none){.hdr[data-astro-cid-nen7h5rs].is-scrolled[data-theme=ink]{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0b0b0df5!important}.hdr[data-astro-cid-nen7h5rs].is-scrolled[data-theme=blue]{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0644f6f7!important}}
 .hero-dot[data-astro-cid-lcdefpme]{line-height:1.05!important}
+.spot-name .spot-sub{display:block;margin-top:5px;font-family:var(--f-sans);font-size:12.5px;font-weight:600;letter-spacing:.02em;text-transform:none;line-height:1.15;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.spot-card.is-dock .spot-name:has(.spot-sub):after{content:none}.spot-card.is-dock .spot-name .spot-sub:after{content:" →"}

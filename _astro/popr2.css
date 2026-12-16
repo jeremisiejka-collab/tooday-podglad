@@ -36,13 +36,19 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y;-webkit-text-s
 .ct-head{font-weight:900;font-stretch:112%;letter-spacing:-.035em;line-height:1.02}
 html{scroll-padding-top:0!important}
 .hero-bar{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;isolation:isolate}
-.hero-bar .hero-slide{transition:clip-path 1.05s cubic-bezier(.77,0,.18,1)!important;backface-visibility:hidden}
-.hero-bar.reel .hero-slide,.hero-bar.reel .hero-slide>span{transition:none!important}
-.hero-bar .hero-slide>span{translate:0 24%;transition:translate 1.05s cubic-bezier(.77,0,.18,1),opacity .9s ease;text-rendering:geometricPrecision}
-.hero-bar .hero-slide.on>span{translate:0 0;opacity:1}
-.hero-bar .hero-slide.out>span{translate:0 -16%;opacity:.35}
+.hero-bar .hero-slide{clip-path:none!important;transform:translate3d(0,100%,0);transition:none!important;will-change:transform;backface-visibility:hidden}
+.hero-bar .hero-slide.on{transform:translate3d(0,0,0);transition:transform .85s cubic-bezier(.76,0,.2,1)!important;z-index:1}
+.hero-bar .hero-slide.out{transform:translate3d(0,-100%,0);transition:transform .85s cubic-bezier(.76,0,.2,1)!important}
+.hero-bar.reel .hero-slide{transition:none!important}
+.hero-bar .hero-slide>span{text-rendering:geometricPrecision}
 .hero-bar figcaption .hero-name{transition:opacity .3s}
-@media (prefers-reduced-motion:reduce){.hero-bar .hero-slide,.hero-bar .hero-slide>span{transition:none!important;translate:none}}
+@media (prefers-reduced-motion:reduce){.hero-bar .hero-slide{transition:none!important}}
 .hero-bar figcaption{transition:background .35s,color .35s}
-.hero-bar.cap-dark figcaption{background:none;color:#05080f}
+.hero-bar.cap-dark figcaption{background:none!important;color:#05080f!important}
 .hero-bar figcaption .hero-name{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}
+@media (aspect-ratio<=5/4){.hero-lock[data-astro-cid-lcdefpme]{justify-content:space-between!important}}
+.hero-dot span{white-space:nowrap}
+.hero-dot{position:relative;font-size:clamp(10px,calc(var(--bw) * .092),26px)!important}
+.hero-dot svg{position:absolute;top:calc(var(--bw) * .075);right:calc(var(--bw) * .075)}
+@media (min-width:1800px){.hdr,.hero-meta{zoom:1.2}}
+@media (min-width:2300px){.hdr,.hero-meta{zoom:1.45}}

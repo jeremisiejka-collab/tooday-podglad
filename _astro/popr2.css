@@ -36,7 +36,7 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y;-webkit-text-s
 .ct-head{font-weight:900;font-stretch:112%;letter-spacing:-.035em;line-height:1.02}
 html{scroll-padding-top:0!important}
 .hero-bar{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;isolation:isolate}
-.hero-bar .hero-slide{clip-path:none!important;transform:translate3d(0,100%,0);transition:none!important;will-change:transform;backface-visibility:hidden}
+.hero-bar .hero-slide{clip-path:none!important;transform:translate3d(0,100%,0);transition:none!important}
 .hero-bar .hero-slide.on{transform:translate3d(0,0,0);transition:transform .85s cubic-bezier(.76,0,.2,1)!important;z-index:1}
 .hero-bar .hero-slide.out{transform:translate3d(0,-100%,0);transition:transform .85s cubic-bezier(.76,0,.2,1)!important}
 .hero-bar.reel .hero-slide{transition:none!important}

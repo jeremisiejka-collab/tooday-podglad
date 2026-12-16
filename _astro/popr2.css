@@ -33,3 +33,6 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y;-webkit-text-s
 .display .w,.ct-head .w{padding-top:.34em;margin-top:-.34em;padding-right:.1em;margin-right:-.1em}
 .display,.ct-head{font-weight:800}
 .ct-head{letter-spacing:-.005em;line-height:.98}
+.w{overflow:visible!important;clip-path:inset(-.6em -.3em 0 -.3em)}
+.display .w,.ct-head .w{padding-top:0;margin-top:0;padding-right:0;margin-right:0}
+.ct-head{line-height:1.02}
